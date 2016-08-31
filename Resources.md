@@ -72,6 +72,9 @@ Links:
 
 
 ## Timothy's PyLogit package
+- Looks fantastic!
+
+Links:
 - https://github.com/timothyb0912/pylogit
 
 
@@ -80,6 +83,7 @@ Links:
 - uses `numpy` for matrix algebra
 - uses L-BFGS-B from `scipy.optimize` to maximize the log-likelihood
 
+Links:
 - [live code](https://github.com/udst/urbansim/)
 - [documentation](http://udst.github.io/urbansim/)
 - https://github.com/UDST/urbansim/blob/master/urbansim/urbanchoice/
@@ -89,6 +93,7 @@ Links:
 - extends UrbanSim MNL to improve Nested Logit handling
 - tends to use `pandas` DataFrame operations instead of `numpy`
 
+Links:
 - [live code](https://github.com/UDST/activitysim)
 - [documentation](http://udst.github.io/activitysim/)
 - [scientific computing best practices](https://github.com/UDST/activitysim/wiki/Software-Management)
