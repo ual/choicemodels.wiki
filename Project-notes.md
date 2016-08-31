@@ -28,23 +28,23 @@ Take notes on functionality, implementation, limitations, etc:
 
 
 ### GMNL (R package)
-
 - open-source with GPL-2/3 license
 - focuses on MNL, mixed MNL, latent class MNL, mixed-mixed MNL
 - plus scale heterogeneity MNL, generalized MNL
 - several thousand lines of code
 
-- homepage - http://msarrias.weebly.com/gmnl-package-in-r.html
-- package index - https://cran.r-project.org/web/packages/gmnl/index.html
-- paper - http://msarrias.weebly.com/uploads/3/7/7/8/37783629/gmnl_v2_vignette.pdf
-- API - https://cran.r-project.org/web/packages/gmnl/gmnl.pdf
-- code mirror - https://github.com/cran/gmnl
+Links:
+- [homepage](http://msarrias.weebly.com/gmnl-package-in-r.html)
+- [package index](https://cran.r-project.org/web/packages/gmnl/index.html)
+- [paper](http://msarrias.weebly.com/uploads/3/7/7/8/37783629/gmnl_v2_vignette.pdf)
+- [API](https://cran.r-project.org/web/packages/gmnl/gmnl.pdf)
+- [code mirror](https://github.com/cran/gmnl)
 
 
 ### Python Biogeme
-
 - python executable wrapper of C++ code
 
+Links:
 - homepage - http://biogeme.epfl.ch/home.html
 - how-to - http://biogeme.epfl.ch/documentation/pythonfirstmodel.pdf
 
