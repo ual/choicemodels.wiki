@@ -75,6 +75,11 @@ Links:
 - https://github.com/timothyb0912/pylogit
 
 
-## UrbanSim and ActivitySim
-- https://github.com/UDST/urbansim/tree/master/urbansim/urbanchoice
+## UrbanSim
+- basic MNL
+- uses `numpy` for matrix algebra and L-BFGS-B from `scipy.optimize` to minimize the log-likelihood
+- https://github.com/UDST/urbansim/blob/master/urbansim/urbanchoice/mnl.py
+
+
+## ActivitySim
 - https://github.com/UDST/activitysim/blob/master/activitysim/nl.py
