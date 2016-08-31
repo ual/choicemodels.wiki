@@ -92,7 +92,10 @@ Links:
 
 ## ActivitySim
 - extends UrbanSim MNL to improve Nested Logit handling
-- tends to use `pandas` DataFrame operations instead of `numpy`
+- includes some `pandas` dependencies as well as `numpy`
+- MNL is handled in the `simple_simulate` method ([code](https://github.com/UDST/activitysim/blob/master/activitysim/activitysim.py#L442))
+- NL is handled in the `nested_simulate` method ([code](https://github.com/UDST/activitysim/blob/master/activitysim/activitysim.py#L332))
+- not sure how models are estimated
 
 Links:
 - [live code](https://github.com/UDST/activitysim)
