@@ -41,7 +41,7 @@ Links:
 - includes basic MNL only ([MNLogit class](http://statsmodels.sourceforge.net/stable/discretemod.html))
 - code is developed in public on GitHub, progress has slowed in last couple years
 - extensions to MNL do not seem to be on their roadmap, based on a skim of the wiki and mailing list
-- their development strategy is to use a single master branch with "tags" for release versions, and one-off development branches for each feature in progress
+- their development workflow uses a single master branch with "tags" for release versions, and one-off development branches for each feature in progress
 
 Links:
 - [homepage](http://statsmodels.sourceforge.net)
