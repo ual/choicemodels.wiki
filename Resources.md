@@ -86,7 +86,8 @@ Links:
 Links:
 - [live code](https://github.com/udst/urbansim/)
 - [documentation](http://udst.github.io/urbansim/)
-- https://github.com/UDST/urbansim/blob/master/urbansim/urbanchoice/
+- [mnl.py](https://github.com/UDST/urbansim/blob/master/urbansim/urbanchoice/mnl.py)
+- [pmat.py](https://github.com/UDST/urbansim/blob/master/urbansim/urbanchoice/pmat.py)
 
 
 ## ActivitySim
@@ -97,5 +98,5 @@ Links:
 - [live code](https://github.com/UDST/activitysim)
 - [documentation](http://udst.github.io/activitysim/)
 - [scientific computing best practices](https://github.com/UDST/activitysim/wiki/Software-Management)
-- https://github.com/UDST/activitysim/blob/master/activitysim/activitysim.py
-- https://github.com/UDST/activitysim/blob/master/activitysim/nl.py
+- [activitysim.py](https://github.com/UDST/activitysim/blob/master/activitysim/activitysim.py)
+- [nl.py](https://github.com/UDST/activitysim/blob/master/activitysim/nl.py)
