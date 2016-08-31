@@ -56,7 +56,7 @@ Links:
 - popular python library for machine learning, focused more on prediction and less on statistical tests
 - open-source with BSD 3-clause license
 - code is developed in public on GitHub
-- each model is a `class` with `fit` and `predict` methods
+- each model is a class with `fit` and `predict` methods
 
 Links:
 - [homepage](http://scikit-learn.org/)
