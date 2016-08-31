@@ -12,7 +12,7 @@
 - Timothy's work on mixed logit
 
 
-### GMNL (R package)
+## GMNL (R package)
 - open-source with GPL-2/3 license
 - focuses on MNL, mixed MNL, latent class MNL, mixed-mixed MNL
 - plus scale heterogeneity MNL, generalized MNL
@@ -26,7 +26,7 @@ Links:
 - [code mirror](https://github.com/cran/gmnl)
 
 
-### Python Biogeme
+## Python Biogeme
 - python executable wrapper of C++ code
 
 Links:
@@ -34,7 +34,7 @@ Links:
 - [how-to](http://biogeme.epfl.ch/documentation/pythonfirstmodel.pdf)
 
 
-### Statsmodels
+## Statsmodels
 - popular python library for statistical estimation
 - open-source with modified BSD 3-clause license
 - includes basic MNL only
