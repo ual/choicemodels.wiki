@@ -2,7 +2,7 @@ The ChoiceModels package will be part of UDST, but it may make sense to begin de
 
 ### Option 1: work directly in UDST
 
-The `master` branch of `UDST/choicemodels` would contain our live development copy, with new features going into branches and then rapidly merged into `master` through pull requests. Stable release versions would be "tagged" in the history. This is how the `statsmodels` package is managed.
+The `master` branch of `UDST/choicemodels` would contain our live development copy, with new features going into branches and then rapidly merged into `master` through pull requests. Stable release versions would be "tagged" in the history. This is how `statsmodels` and `scikit-learn` are managed.
 
 Advantages:
 - Only one fork to keep track of
