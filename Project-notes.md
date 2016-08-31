@@ -13,10 +13,6 @@
 - tk
 
 
-
-## Development guidelines
-
-
 ## Tasks
 - diagram out the functionality of each type of model, and the estimation algorithms we'd use
 - is there a clear order in which we should work on features?
