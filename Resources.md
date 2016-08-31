@@ -47,6 +47,7 @@ Links:
 - [homepage](http://statsmodels.sourceforge.net)
 - [documentation](http://statsmodels.sourceforge.net/stable/index.html)
 - [live code](https://github.com/statsmodels/statsmodels/)
+- [wiki](https://github.com/statsmodels/statsmodels/wiki/_pages)
 - [guidelines for developer contributions](http://statsmodels.sourceforge.net/devel/dev/index.html)
 - [mailing list](https://groups.google.com/forum/#!forum/pystatsmodels)
 - [old thread discussing strategies for extending MNL](https://groups.google.com/forum/#!searchin/pystatsmodels/mnl%7Csort:relevance/pystatsmodels/yiPqfX-UQ3A/DF5b9QgJ1XwJ)
