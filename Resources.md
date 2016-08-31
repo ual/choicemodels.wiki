@@ -70,3 +70,8 @@ Links:
 
 ## Timothy's PyLogit package
 - https://github.com/timothyb0912/pylogit
+
+
+## UrbanSim and ActivitySim
+- https://github.com/UDST/urbansim/tree/master/urbansim/urbanchoice
+- https://github.com/UDST/activitysim/blob/master/activitysim/nl.py
