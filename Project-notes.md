@@ -22,7 +22,7 @@ Take notes on functionality, implementation, limitations, etc:
 - Scikit-learn
 - MNL implementations in UrbanSim and ActivitySim
 - Angelo Guevara papers
-- Michael Jordan's student Fabian worked on expectation maximization algorithms a few years ago; code was well engineered
+- Michael Jordan's student Fabian worked on expectation-maximization (EM) algorithms a few years ago; code was well engineered
 - Vij's work on latent classes borrowed from this, and was later extended by Feras
 - Timothy's work on mixed logit
 
@@ -45,28 +45,27 @@ Links:
 - python executable wrapper of C++ code
 
 Links:
-- homepage - http://biogeme.epfl.ch/home.html
-- how-to - http://biogeme.epfl.ch/documentation/pythonfirstmodel.pdf
+- [homepage](http://biogeme.epfl.ch/home.html)
+- [how-to](http://biogeme.epfl.ch/documentation/pythonfirstmodel.pdf)
 
 
 ### Statsmodels
-
 - popular python library for statistical estimation
 - open-source with modified BSD 3-clause license
 - includes basic MNL only
-
 - code is developed in public on Github
 - should be a good model for our library
 - development has slowed down in last couple years
 - extensions to MNL do not seem to be on their roadmap, based on a skim of the wiki and mailing list
 - their development strategy is to use a single master branch with “tags” for release versions, and one-off development branches for each feature in progress
 
-- homepage - http://statsmodels.sourceforge.net
-- documentation - http://statsmodels.sourceforge.net/stable/index.html
-- live code - https://github.com/statsmodels/statsmodels/
-- guidelines for developer contributions - http://statsmodels.sourceforge.net/devel/dev/index.html
-- mailing list - https://groups.google.com/forum/#!forum/pystatsmodels
-- old thread discussing strategies for extending MNL - https://groups.google.com/forum/#!searchin/pystatsmodels/mnl%7Csort:relevance/pystatsmodels/yiPqfX-UQ3A/DF5b9QgJ1XwJ
+Links:
+- [homepage](http://statsmodels.sourceforge.net)
+- [documentation](http://statsmodels.sourceforge.net/stable/index.html)
+- [live code](https://github.com/statsmodels/statsmodels/)
+- [guidelines for developer contributions](http://statsmodels.sourceforge.net/devel/dev/index.html)
+- [mailing list](https://groups.google.com/forum/#!forum/pystatsmodels)
+- [old thread discussing strategies for extending MNL](https://groups.google.com/forum/#!searchin/pystatsmodels/mnl%7Csort:relevance/pystatsmodels/yiPqfX-UQ3A/DF5b9QgJ1XwJ)
 
 
 
