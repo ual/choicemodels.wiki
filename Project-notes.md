@@ -1,4 +1,5 @@
 ## Project objectives
+
 - Create an open-source python library for estimating advanced discrete choice models
 - Interface should resemble statsmodels and scikit-learn, for ease of use and potential future integration
 - Robust codebase: well organized, well documented, unit-tested, etc.
@@ -27,6 +28,7 @@ Take notes on functionality, implementation, limitations, etc:
 
 
 ### GMNL (R package)
+
 - open-source with GPL-2/3 license
 - focuses on MNL, mixed MNL, latent class MNL, mixed-mixed MNL
 - plus scale heterogeneity MNL, generalized MNL
@@ -40,6 +42,7 @@ Take notes on functionality, implementation, limitations, etc:
 
 
 ### Python Biogeme
+
 - python executable wrapper of C++ code
 
 - homepage - http://biogeme.epfl.ch/home.html
@@ -47,6 +50,7 @@ Take notes on functionality, implementation, limitations, etc:
 
 
 ### Statsmodels
+
 - popular python library for statistical estimation
 - open-source with modified BSD 3-clause license
 - includes basic MNL only
