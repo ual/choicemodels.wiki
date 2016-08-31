@@ -1,10 +1,10 @@
-## Resources and similar tools
-
-Take notes on functionality, implementation, limitations, etc:
+#### Related software packages
 - GMNL (R package)
 - Python Biogeme
 - Statsmodels
 - Scikit-learn
+
+#### Other resources to draw from
 - MNL implementations in UrbanSim and ActivitySim
 - Angelo Guevara papers
 - Michael Jordan's student Fabian worked on expectation-maximization (EM) algorithms a few years ago; code was well engineered
