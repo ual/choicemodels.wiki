@@ -57,8 +57,8 @@ Links:
 - popular python library for machine learning, focused more on prediction and less on statistical tests
 - open-source with BSD 3-clause license
 - each model is a class with `fit` and `predict` methods
-- code is developed in public on GitHub
 - minimal Logit support ([LogisticRegression class](http://scikit-learn.org/stable/modules/linear_model.html#logistic-regression))
+- code is developed in public on GitHub
 
 Links:
 - [homepage](http://scikit-learn.org/)
