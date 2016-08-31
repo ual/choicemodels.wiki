@@ -6,10 +6,10 @@
 
 #### Other resources to draw from
 - MNL implementations in UrbanSim and ActivitySim
+- Timothy's PyLogit package
 - Angelo Guevara papers
 - Michael Jordan's student Fabian worked on expectation-maximization (EM) algorithms a few years ago; code was well engineered
-- Vij's work on latent classes borrowed from this, and was later extended by Feras
-- Timothy's work on mixed logit
+- Vij's work on latent classes borrowed from this, and was then extended by Feras
 
 
 ## GMNL (R package)
