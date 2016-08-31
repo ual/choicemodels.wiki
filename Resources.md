@@ -36,7 +36,7 @@ Links:
 
 ## Statsmodels
 - popular python library for statistical estimation
-- open-source with modified BSD 3-clause license
+- open-source with BSD 3-clause license
 - includes basic MNL only
 - code is developed in public on Github
 - should be a good model for our library
