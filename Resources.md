@@ -76,10 +76,21 @@ Links:
 
 
 ## UrbanSim
-- basic MNL
-- uses `numpy` for matrix algebra and L-BFGS-B from `scipy.optimize` to minimize the log-likelihood
-- https://github.com/UDST/urbansim/blob/master/urbansim/urbanchoice/mnl.py
+- basic MNL (also 2-level nested Logit?)
+- uses `numpy` for matrix algebra
+- uses L-BFGS-B from `scipy.optimize` to maximize the log-likelihood
+
+- [live code](https://github.com/udst/urbansim/)
+- [documentation](http://udst.github.io/urbansim/)
+- https://github.com/UDST/urbansim/blob/master/urbansim/urbanchoice/
 
 
 ## ActivitySim
+- extends UrbanSim MNL to improve Nested Logit handling
+- tends to use `pandas` DataFrame operations instead of `numpy`
+
+- [live code](https://github.com/UDST/activitysim)
+- [documentation](http://udst.github.io/activitysim/)
+- [scientific computing best practices](https://github.com/UDST/activitysim/wiki/Software-Management)
+- https://github.com/UDST/activitysim/blob/master/activitysim/activitysim.py
 - https://github.com/UDST/activitysim/blob/master/activitysim/nl.py
