@@ -37,7 +37,8 @@ Links:
 ## Statsmodels
 - popular python library for statistical estimation
 - open-source with BSD 3-clause license
-- includes basic MNL only
+- the interface uses one set of classes for model estimation and a separate set for storing results
+- includes basic MNL only ([MNLogit class](http://statsmodels.sourceforge.net/stable/discretemod.html))
 - code is developed in public on GitHub, progress has slowed in last couple years
 - extensions to MNL do not seem to be on their roadmap, based on a skim of the wiki and mailing list
 - their development strategy is to use a single master branch with "tags" for release versions, and one-off development branches for each feature in progress
@@ -55,8 +56,9 @@ Links:
 ## Scikit-learn
 - popular python library for machine learning, focused more on prediction and less on statistical tests
 - open-source with BSD 3-clause license
-- code is developed in public on GitHub
 - each model is a class with `fit` and `predict` methods
+- code is developed in public on GitHub
+- minimal Logit support ([LogisticRegression class](http://scikit-learn.org/stable/modules/linear_model.html#logistic-regression))
 
 Links:
 - [homepage](http://scikit-learn.org/)
