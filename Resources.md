@@ -38,11 +38,9 @@ Links:
 - popular python library for statistical estimation
 - open-source with BSD 3-clause license
 - includes basic MNL only
-- code is developed in public on Github
-- should be a good model for our library
-- development has slowed down in last couple years
+- code is developed in public on GitHub, progress has slowed in last couple years
 - extensions to MNL do not seem to be on their roadmap, based on a skim of the wiki and mailing list
-- their development strategy is to use a single master branch with “tags” for release versions, and one-off development branches for each feature in progress
+- their development strategy is to use a single master branch with "tags" for release versions, and one-off development branches for each feature in progress
 
 Links:
 - [homepage](http://statsmodels.sourceforge.net)
@@ -51,8 +49,24 @@ Links:
 - [guidelines for developer contributions](http://statsmodels.sourceforge.net/devel/dev/index.html)
 - [mailing list](https://groups.google.com/forum/#!forum/pystatsmodels)
 - [old thread discussing strategies for extending MNL](https://groups.google.com/forum/#!searchin/pystatsmodels/mnl%7Csort:relevance/pystatsmodels/yiPqfX-UQ3A/DF5b9QgJ1XwJ)
+- [stack overflow tag](http://stackoverflow.com/questions/tagged/statsmodels)
+
+
+## Scikit-learn
+- popular python library for machine learning, focused more on prediction and less on statistical tests
+- open-source with BSD 3-clause license
+- code is developed in public on GitHub
+- each model is a `class` with `fit` and `predict` methods
+
+Links:
+- [homepage](http://scikit-learn.org/)
+- [live code](https://github.com/scikit-learn/scikit-learn)
+- [API documentation](http://scikit-learn.org/stable/modules/classes.html)
+- [wiki](https://github.com/scikit-learn/scikit-learn/wiki)
+- [guidelines for developer contributions](https://github.com/scikit-learn/scikit-learn/wiki/Contributors-Guide)
+- [mailing list](https://sourceforge.net/p/scikit-learn/mailman/scikit-learn-general/)
+- [stack overflow tag](http://stackoverflow.com/questions/tagged/scikit-learn)
 
 
 ## Timothy's PyLogit package
 - https://github.com/timothyb0912/pylogit
-
