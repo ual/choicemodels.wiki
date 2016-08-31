@@ -51,3 +51,8 @@ Links:
 - [guidelines for developer contributions](http://statsmodels.sourceforge.net/devel/dev/index.html)
 - [mailing list](https://groups.google.com/forum/#!forum/pystatsmodels)
 - [old thread discussing strategies for extending MNL](https://groups.google.com/forum/#!searchin/pystatsmodels/mnl%7Csort:relevance/pystatsmodels/yiPqfX-UQ3A/DF5b9QgJ1XwJ)
+
+
+## Timothy's PyLogit package
+- https://github.com/timothyb0912/pylogit
+
