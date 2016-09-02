@@ -21,6 +21,7 @@ Documentation
 Implementation Details and Features
 -----------------------------------
 - Add parameter constraint capabilities to 'standard' logit-type models (i.e. all currently implemented models aside from nested logit and mixed logit).
+- Refactor the model object construction (in base_multinomial_cm_v2.py) so that the checks of argument validity are placed into their own functions.
 - Refactor the logit-type models to make use of an abstract estimation script. The various model files should merely perform specialized argument checking and creation of the various objects and functions (such as utility transformations and derivative functions) needed to estimate the logit-type models. This should reduce code duplication across models.
 - Refactor the function for creating the long form mappings so it uses loops rather than creating giant dense matrices. This should help when dealing with alrge datasets. Perhaps make use of an if-statement that switches between routines based on the size of the 'wide-format' data.
 - Refactor the panel_predict function for mixed logit models so it is not one huge unwieldy function.
