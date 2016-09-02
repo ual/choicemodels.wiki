@@ -6,7 +6,7 @@ Building off PyLogit, there are a number of tasks that already need to be comple
 Testing
 -------
 - Write unit tests for all 'basic' functions and integration tests for pieces of the codebase that call one another. At minimum, push code (i.e. statement) coverage to 100%.
-- Add defensive code to the nested logit and mxied logit code to check argument validity and trigger helpful error messages when incorrect arguments are passed.
+- Add defensive code to the nested logit and mixed logit code to check argument validity and trigger helpful error messages when incorrect arguments are passed.
 
 Documentation
 -------------
