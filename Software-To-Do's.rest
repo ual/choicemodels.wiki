@@ -1,7 +1,7 @@
 To Do
 =====
 
-Building off PyLogit, there are a number of tasks that already need to be completed to make the project easy for others to build off of, and to make the project maximally useful for others. These are detailed below, but we should feel free to add things as its deemed necessary. The tasks below are in order based on how important I think each of the tasks are.
+Building off PyLogit, there are a number of tasks that already need to be completed to make the project easy for others to build off of, and to make the project maximally useful for others. These are detailed below, but we should feel free to add things as they're deemed necessary. The tasks below are in order based on how important I think each of the tasks are.
 
 Testing
 -------
