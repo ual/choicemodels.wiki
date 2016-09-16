@@ -1,6 +1,6 @@
 ## Models to include
 
-Logit (binomial)
+### Logit (binomial)
 - adapt from MNL, or just wrap StatsModels
 
 Multinomial Logit
