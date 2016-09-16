@@ -8,7 +8,7 @@
   - begin with Timothy’s implementation
 - Mixed Logit (with Normal mixing distributions)
   - begin with Timothy’s implementation
- Latent Class
+- Latent Class
   - begin with Feras’s implementation
 - Mixed-Mixed (i.e. mixed + latent class)
   - ?
