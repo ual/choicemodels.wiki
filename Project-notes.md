@@ -17,9 +17,11 @@
 
 - Using instrumental variables to reduce bias in price coefficients
   - This could end up either as a prescribed use pattern, or as a class of hybrid model that ChoiceModels can automatically configure
+
 - Include a variety of methods for sampling alternatives from large choice sets 
   - See Guevara’s papers
   - This could end up as a configuration option for various ChoiceModels classes
+
 - Representations of constrained supply, or price adjustment based on supply and demand
   - These could be types of hybrid models that ChoiceModels can automatically configure
 
@@ -40,5 +42,6 @@
 - Asymmetric MNL 
   - Clog-log, Scobit, Uneven Logit, Asymmetric Logit
   - from Timoythy’s PyLogit package
+
 - Scale Heterogeneity MNL and Generalized MNL
   - from GMNL R package
