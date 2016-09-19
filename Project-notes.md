@@ -1,4 +1,4 @@
-## Models to include
+## Core models to include
 
 - Logit (binomial)
   - adapt from MNL, or just wrap StatsModels
