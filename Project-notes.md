@@ -10,8 +10,7 @@
   - begin with Timothy’s implementation
 - Latent Class
   - begin with Feras’s implementation
-- Mixed-Mixed (i.e. mixed + latent class)
-  - ?
+
 
 ## Approaches to improving the suitability of MNL for location choice modeling
 
@@ -24,6 +23,7 @@
 
 - Representations of constrained supply, or price adjustment based on supply and demand
   - These could be types of hybrid models that ChoiceModels can automatically configure
+
 
 ## Ongoing side tasks
 
@@ -38,6 +38,8 @@
 
 
 ## Other types of models to potentially include
+
+- Mixed-Mixed (i.e. mixed + latent class)
 
 - Asymmetric MNL 
   - Clog-log, Scobit, Uneven Logit, Asymmetric Logit
