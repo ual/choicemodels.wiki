@@ -25,6 +25,6 @@ Implementation Details and Features
 - Refactor the logit-type models to make use of an abstract estimation script. The various model files should merely perform specialized argument checking and creation of the various objects and functions (such as utility transformations and derivative functions) needed to estimate the logit-type models. This should reduce code duplication across models.
 - Refactor the function for creating the long form mappings so it uses loops rather than creating giant dense matrices. This should help when dealing with alrge datasets. Perhaps make use of an if-statement that switches between routines based on the size of the 'wide-format' data.
 - Refactor the panel_predict function for mixed logit models so it is not one huge unwieldy function.
-- Amend probability function for nested logit so it can with 2D systematic utility arrays, whether that comes from multiple design matrices (i.e. a 3D design array) and a 1D coefficient array or from multiple sets of coefficients (i.e. a 2D design array and a 2D coefficient array).
+- Amend probability function for nested logit so it can deal with 2D systematic utility arrays, whether that comes from multiple design matrices (i.e. a 3D design array) and a 1D coefficient array or from multiple sets of coefficients (i.e. a 2D design array and a 2D coefficient array).
 - Make the codebase compatible with Python 3.
 - Create ipython notebook demonstrating how to convert a long format dataframe to wide format (in case one wants to use packages such as statsmodels or PythonBiogeme).
